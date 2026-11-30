@@ -1,8 +1,8 @@
 # Defend Your Weirdest Food Combo in One Line
 
-[![rank](https://make.fun/badge/cocolats18-svg/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870-entry/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![reward](https://make.fun/badge/cocolats18-svg/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870-entry/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
-[![entries](https://make.fun/badge/cocolats18-svg/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870-entry/entries.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![make.fun · u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![rank](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/cocolats18-svg/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870-entry/rank.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
+[![reward](https://make.fun/badge/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870/cocolats18-svg/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870-entry/reward.svg)](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870)
 
 A one-line defense of a strange food pairing, written for the make.fun bounty
 [u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870](https://make.fun/bounty/u-azazex-defend-your-weirdest-food-combo-in-one-line-410dd870).
